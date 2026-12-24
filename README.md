@@ -52,11 +52,7 @@ Then open <http://localhost:5190>. `npm run build` writes the finished static si
 
 ## Deploy
 
-[vercel.json](vercel.json) holds the build and caching settings for Vercel. To publish a new version:
-
-```sh
-npx vercel deploy --prod
-```
+Vercel publishes the site automatically. Every push to `main` goes live, and other branches get a preview link. The build and caching settings are in [vercel.json](vercel.json).
 
 ## Project structure
 
